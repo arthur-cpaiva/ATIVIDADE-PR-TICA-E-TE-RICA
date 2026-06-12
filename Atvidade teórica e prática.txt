@@ -1,0 +1,64 @@
+1. Seleciona todos os elementos em uma página. Propriedades:
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+
+2. Faz com que largura e altura incluam padding e borda. É importante para definir o limite de espaço da página.
+
+3. Ambos centralizam tudo que for possível na página. Margin remove as margens padrão dos elementos e padding, remove os espaçamentos internos padrão. 
+
+4. O Display Flex ativa o flexbox, deixando um elemento do lado do outro, o justify-content distribui os elementos nas extremidades e align -items, alinha os elementos verticalmente ao centro.
+
+5. Funciona dando a opção de esconder o menu.
+
+6. Com linear-gradient, é possível misturar algumas cores indo da direita pra esquerda ou da esquerda pra direita.
+
+7. Min-height define uma altura mínima para onde ficará os elementos que estarão dessa classe.
+
+8. O hover gera um efeito ao passar o mouse. Ele está aplicado na classe .botão e na tag <a>, onde ficam os links dentro da classe .menu.
+
+9. Ele permite quebrar linhas.
+
+10. Ajusta a imagem sem deforma-la.
+
+11. Uma naturalmente deixa os elementos espaçados e com o gap, é possível controlar melhor esse espaçamento entre eles.
+
+12. Ele serve pra deixar  elementos na frente de outros. Com o número, é possível adicionar outros z-index para ficar sobre ou atrás da propriedade aplicada.
+
+13. Flex-direction: row, organiza os itens da horizontal (esquerda pra direita). Flex-direction: column: Organiza os itens na vertical (de cima para baixo.O Column funciona melhor em celulares e telas menores que 600px.
+
+14. Max-width define o tamanho máximo da largura de tela onde será aplicado as propriedades no CSS. Cabeçalhos, menus, ícones, logos, links, cards, textos, espaçamentos (padding, margin, gap), banners, botões.
+
+15. Position: relative no cabeçalho cria um ponto de referência e permite mover o elemento sem tirá-lo do lugar original. O position:absolute pega essa referência e ajuda no posicionamento no mobile.
+
+16. O alt serve como descrição das imagens, caso a imagem não carregue, o texto é exibido no lugar dela.
+
+17. Header é o cabeçalho da pagina, onde se coloca menu,título e etc. Main é o conteúdo que estará dentro da página. Footer seria o rodapé. As divs servem pra separar cada elemento da página por classes e ids, ajudando na estilização com CSS e Javascrispt. 
+
+18. Ele identifica o "menu-check", que está no input. Com isso, é possível associar o rótulo a um campo de formulário.
+
+19. RGB(0, 63, 125). A diferença está apenas na sintaxe.
+
+20. Em row, continua padrão. Em column-reverse, a imagem fica acima do texto. O flex Direction controla a estrutura a partir do display:flex.
+
+21. Ao realizar a alteração, os links cobriram o logo e ícone do menu. A explicação de ter mudado, é referente ao position:absolute, que faz com que o top possa controlar as margens da classe selecionada.
+
+22. Nada mudou. Media Queries e min-height são importantes pra se definir qual será a estilização para o tamanho de tela especificado.
+
+23. Não foi feita a quebra de linha, todos os textos ficaram empilhados, um em cima do outro. Só é possível controlar, se o se for utilizado o display:flex.
+
+24. Os itens do rodapé ficaram a direita. Ao definir position absolute e right:0, os itens ficaram alinhados direita, graças a referência feita no rodapé da pagina em tamanho de tela normal.
+
+25. As fontes diminuíram de tamanho. Em telas menores, é importante definir um tamanho de fonte de caiba perfeitamente em nessa telas.
+
+26. Os elementos do banner, ficaram todos á esquerda. O align-iten:flex-start é utilizado para alinhas os elementos no inicio de um container flexbox.
+
+27. Cada card ficou com um tamanho menor. Como fica menor, graças a responsividade, os cards se alinharam ao tamanho exercido na querie.
+
+28. Os links do menu, ficaram atrás do banner. O z-index serve pra exercer quando os itens ficarão na frente ou atrás de outros elementos.
+
+29. O segundo card ficou maior que os outros. Quando usamos flex-wrap, os elementos podem quebrar para uma nova linha. O align-items organiza os elementos dentro de cada linha, mas não mexe na distância entre as linhas. Para organizar as linhas entre si, usamos align-content.
+
+30. O tamanho de tela foi alterado, fazendo com que a estilização aplicada para tela máx 768px fosse aplicada para uma tela máx 1024px.
+

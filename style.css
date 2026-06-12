@@ -1,0 +1,460 @@
+* {
+    /* Remove as margens padrão dos elementos */
+    margin: 0;
+    /* Remove os espaçamentos internos padrão */
+    padding: 0;
+    /* Faz com que largura e altura incluam padding e borda */
+    box-sizing: border-box;
+}
+
+/* Estilização geral do corpo da página */
+body {
+    /* Define a fonte principal do site */
+    font-family: Arial, Helvetica, sans-serif;
+    /* Cor de fundo da página */
+    background-color: #f4f6f9;
+    /* Cor padrão dos textos */
+    color: #222;
+}
+
+/* Cabeçalho do site */
+.cabecalho {
+    /* Cor de fundo azul */
+    background-color: #003f7d;
+    /* Cor do texto branca */
+    color: white;
+    /* Espaçamento interno vertical e horizontal */
+    padding: 20px 8%;
+    /* Ativa o Flexbox */
+    display: flex;
+    /* Distribui os elementos nas extremidades */
+    justify-content: space-between;
+    /* Alinha os elementos verticalmente ao centro */
+    align-items: center;
+    /* Permite posicionar elementos filhos com position absolute */
+    position: relative
+}
+
+/* Título da logo */
+.logo h2 {
+    /* Tamanho da fonte */
+    font-size: 32px;
+}
+
+/* Subtítulo da logo */
+.logo p {
+    /* Tamanho da fonte menor */
+    font-size: 14px;
+}
+
+/* Menu de navegação */
+.menu {
+    /* Exibe os links lado a lado */
+    display: flex;
+    /* Espaçamento entre os links */
+    gap: 25px;
+}
+
+/* Links do menu */
+.menu a {
+    /* Cor branca */
+    color: white;
+    /* Remove o sublinhado */
+    text-decoration: none;
+    /* Texto em negrito */
+    font-weight: bold;
+}
+
+/* Links do menu */
+.menu a {
+    /* Cor branca */
+    color: white;
+    /* Remove o sublinhado */
+    text-decoration: none;
+    /* Texto em negrito */
+    font-weight: bold;
+}
+
+/* Efeito ao passar o mouse */
+.menu a:hover {
+    /* Altera a cor do link */
+    color: #f7941d;
+}
+
+/* Checkbox utilizado para controlar o menu mobile */
+#menu-check {
+    /* Oculta o checkbox */
+    display: none;
+}
+
+/* Ícone do menu hambúrguer */
+.icone-menu {
+    /* Oculta em telas grandes */
+    display: none;
+    /* Tamanho do ícone */
+    font-size: 35px;
+
+    /* Mostra a mãozinha ao passar o mouse */
+    cursor: pointer;
+    /* Cor branca */
+    color: white;
+}
+
+/* Área do banner principal */
+.banner {
+    /* Altura mínima */
+    min-height: 430px;
+    /* Aplica um escurecimento sobre a imagem */
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("imagens/banner.jpg");
+    /* Faz a imagem preencher toda a área */
+    background-size: cover;
+    /* Centraliza a imagem */
+    background-position: center;
+    /* Ativa Flexbox */
+    display: flex;
+    /* Centraliza verticalmente */
+    align-items: center;
+    /* Espaçamento interno */
+    padding: 40px 8%;
+}
+
+/* Caixa de texto do banner */
+.texto-banner {
+    /* Largura máxima */
+    max-width: 650px;
+    /* Texto branco */
+    color: white;
+}
+
+/* Título principal */
+.texto-banner h1 {
+    /* Tamanho da fonte */
+    font-size: 46px;
+    /* Espaço abaixo */
+    margin-bottom: 20px;
+}
+
+.texto-banner p {
+    /* Tamanho da fonte */
+    font-size: 19px;
+    /* Espaçamento entre linhas */
+    line-height: 1.6;
+    /* Espaço inferior */
+    margin-bottom: 30px;
+}
+
+/* Botão principal */
+.botao {
+    /* Cor de fundo */
+    background-color: #f7941d;
+    /* Cor do texto */
+    color: white;
+    /* Espaçamento interno */
+    padding: 14px 28px;
+    /* Bordas arredondadas */
+    border-radius: 5px;
+    /* Remove sublinhado */
+    text-decoration: none;
+    /* Texto em negrito */
+    font-weight: bold;
+}
+
+/* Efeito ao passar o mouse */
+.botao:hover {
+    /* Escurece o botão */
+    background-color: #d87912;
+}
+
+/* Seção Sobre */
+.sobre {
+    /* Espaçamento interno */
+    padding: 60px 8%;
+    /* Layout flexível */
+    display: flex;
+    /* Alinhamento vertical */
+    align-items: center;
+    /* Espaçamento entre elementos */
+    gap: 40px;
+}
+
+/* Área de texto da seção Sobre */
+.texto-sobre {
+    /* Ocupa espaço disponível */
+    flex: 1;
+}
+
+/* Títulos principais */
+.texto-sobre h2,
+.cursos h2,
+.diferenciais h2,
+.texto-estrutura h2 {
+    /* Cor azul */
+    color: #003f7d;
+    /* Tamanho da fonte */
+    font-size: 32px;
+    /* Espaço abaixo */
+    margin-bottom: 20px;
+}
+
+/* Parágrafos */
+.texto-sobre p,
+.texto-estrutura p {
+    /* Tamanho da fonte */
+    font-size: 17px;
+    /* Espaçamento entre linhas */
+    line-height: 1.7;
+    /* Espaço abaixo */
+    margin-bottom: 15px;
+}
+
+/* Área da imagem da seção Sobre */
+.imagem-sobre {
+    /* Divide espaço igualmente */
+    flex: 1;
+}
+
+/* Imagem da seção Sobre */
+.imagem-sobre img {
+    /* Ocupa toda a largura disponível */
+    width: 100%;
+    /* Bordas arredondadas */
+    border-radius: 12px;
+}
+
+/* Seção Cursos */
+.cursos {
+    /* Fundo branco */
+    background-color: white;
+    /* Espaçamento interno */
+    padding: 60px 8%;
+    /* Centraliza texto */
+    text-align: center;
+}
+
+/* Container dos cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    /* Permite quebrar linha */
+    flex-wrap: wrap;
+}
+
+/* Card individual */
+.card {
+    background-color: #f4f6f9;
+    /* Largura fixa */
+    width: 330px;
+    border-radius: 12px;
+    /* Oculta conteúdo excedente */
+    overflow: hidden;
+    text-align: left;
+    /* Sombra */
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagem do card */
+.card img {
+    width: 100%;
+    height: 200px;
+    /* Ajusta a imagem sem deformar */
+    object-fit: cover;
+}
+
+/* Conteúdo interno do card */
+.conteudo-card {
+    padding: 22px;
+}
+
+/* Título do card */
+.conteudo-card h3 {
+    color: #003f7d;
+    margin-bottom: 12px;
+}
+
+/* Texto do card */
+.conteudo-card p {
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* Link do card */
+.conteudo-card a {
+    color: #f7941d;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Seção Diferenciais */
+.diferenciais {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+/* Container dos diferenciais */
+.itens-diferenciais {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Caixa individual */
+.item {
+    background-color: white;
+    width: 260px;
+    padding: 30px;
+    border-radius: 10px;
+    /* Borda decorativa superior */
+    border-top: 5px solid #f7941d;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Título do diferencial */
+.item h3 {
+    color: #003f7d;
+    margin-bottom: 10px;
+}
+
+/* Texto do diferencial */
+.item p {
+    line-height: 1.6;
+}
+
+/* Seção Estrutura */
+.estrutura {
+    background-color: white;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Divide espaço entre imagem e texto */
+.imagem-estrutura,
+.texto-estrutura {
+    flex: 1;
+}
+
+/* Imagem da estrutura */
+.imagem-estrutura img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #003f7d;
+    color: white;
+    padding: 35px 8%;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Títulos do rodapé */
+.rodape h3 {
+    margin-bottom: 10px;
+}
+
+/* Parágrafos do rodapé */
+.rodape p {
+    margin-bottom: 6px;
+}
+
+/* Configurações para telas menores que 768px */
+@media (max-width: 768px) {
+
+    /* Cabeçalho responsivo */
+    .cabecalho {
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Exibe o menu hambúrguer */
+    .icone-menu {
+        display: block;
+        /* Define a ordem no Flexbox */
+        order: 2;
+    }
+
+    /* Logo aparece primeiro */
+    .logo {
+        order: 1;
+    }
+
+    /* Menu oculto inicialmente */
+    .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #003f7d;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        /* Fica acima dos outros elementos */
+        z-index: 10;
+    }
+
+    /* Links do menu mobile */
+    .menu a {
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+        border-top: 1px solid rgba(255, 255, 255, 0.2)
+    }
+
+    /* Mostra o menu quando o checkbox estiver marcado */
+    #menu-check:checked~.menu {
+        display: flex;
+    }
+
+    /* Ajustes do banner */
+    .banner {
+        min-height: 360px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .texto-banner h1 {
+        font-size: 50px;
+    }
+
+    .texto-banner p {
+        font-size: 16px;
+    }
+
+    /* Empilha os elementos da seção Sobre */
+    .sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Empilha os elementos da seção Estrutura */
+    .estrutura {
+        flex-direction: column;
+        text-align: center
+    }
+
+    /* Card ocupa toda largura */
+    .card {
+        width: 100%;
+    }
+
+    /* Diferencial ocupa toda largura */
+    .item {
+        width: 100%;
+    }
+
+    /* Rodapé em coluna */
+    .rodape {
+        flex-direction: column;
+        text-align: center;
+    }
+}
